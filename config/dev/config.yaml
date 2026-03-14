@@ -1,0 +1,22 @@
+# ShopStream Platform Configuration — Development Environment
+# This file contains environment-specific settings for the dev environment.
+
+environment: dev
+catalog: shopstream_dev
+
+paths:
+  bronze: /tmp/shopstream/dev/bronze
+  silver: /tmp/shopstream/dev/silver
+  gold: /tmp/shopstream/dev/gold
+  checkpoints: /tmp/shopstream/dev/checkpoints
+  raw_landing: /tmp/shopstream/dev/raw
+
+spark:
+  shuffle_partitions: 8        # Low for dev (production might be 200+)
+  max_records_per_file: 100000
+
+data_generation:
+  orders_per_batch: 1000
+  customers_count: 500
+  products_count: 200
+  clickstream_events_per_batch: 5000

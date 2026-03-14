@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter / Databricks notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment / Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Data files (don't commit raw data)
+data/raw/
+data/output/
+*.parquet
+*.csv
+!config/**/*.csv
+
+# Delta Lake local files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Logs
+logs/
+*.log
+
+# Databricks Asset Bundles
+.databricks/
